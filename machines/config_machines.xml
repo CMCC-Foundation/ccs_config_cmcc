@@ -2266,7 +2266,7 @@ This allows using a different mpirun command to launch unit tests
     <OS>LINUX</OS>
     <COMPILERS>intel</COMPILERS>
     <MPILIBS>impi</MPILIBS>
-    <PROJECT>R000</PROJECT>
+    <PROJECT>R001</PROJECT>
     <CIME_OUTPUT_ROOT>/work/cmcc/$ENV{USER}/CMCC-ESM3</CIME_OUTPUT_ROOT>
     <DIN_LOC_ROOT>$ENV{CESMDATAROOT}/inputdata</DIN_LOC_ROOT>
     <DIN_LOC_ROOT_CLMFORC>$DIN_LOC_ROOT/atm/datm7</DIN_LOC_ROOT_CLMFORC>
